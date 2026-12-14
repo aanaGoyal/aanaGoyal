@@ -1,15 +1,16 @@
-<h1 align="center">Hi there, I'm Aana Goyal 👋</h1>
-<h3 align="center">Machine Learning & Deep Learning Enthusiast | Generative AI Explorer</h3>
+# Hi there, I'm Aana Goyal 👋
+
+### Computer Science Student | AI Engineer in Progress | Generative AI & Agentic AI Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00A8E8&center=true&vCenter=true&width=650&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+Large+Language+Models;NLP+%2F+Transformers+%2F+RAG;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00A8E8&center=true&vCenter=true&width=750&lines=Generative+AI+%26+Large+Language+Models;Agentic+AI+%26+RAG+Systems;Machine+Learning+%26+NLP;Building+AI-Powered+Applications;Full-Stack+Development;Learning+DSA+One+Problem+at+a+Time" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/aana-goyal-951386324" target="_blank">
+  <a href="https://linkedin.com/in/aana-goyal-951386324">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://instagram.com/goyal_aana_" target="_blank">
+  <a href="https://instagram.com/goyal_aana_">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="mailto:goyalaana299@gmail.com">
@@ -17,82 +18,128 @@
   </a>
 </p>
 
-I'm a Computer Science student specializing in Artificial Intelligence, passionate about building intelligent systems and exploring how machines learn, reason, and generate.
+I'm a third-year **Computer Science Engineering student specializing in Artificial Intelligence at Chitkara University**, interested in building intelligent systems that solve practical problems.
+
+My interests lie at the intersection of **Artificial Intelligence, Generative AI, Agentic Systems and Software Engineering**.
+
+I enjoy understanding how intelligent systems work, experimenting with different approaches and developing the engineering skills required to turn ideas into practical applications.
+
+Currently, I'm focusing on strengthening my foundations in AI, software development and problem-solving while exploring emerging technologies.
 
 ---
 
-### 🚀 What I'm Currently Learning
+## 🚀 What I'm Currently Exploring
 
-- 🤖 Generative AI & Large Language Models
-- 🧠 Deep Learning & Natural Language Processing
-- 🔎 Retrieval-Augmented Generation (RAG)
-- ⚡ Transformers & Attention Mechanisms
-- 💻 Advanced Data Structures & Algorithms in Java
-- 📊 Data Science & Data Analytics
-
-### 🧠 Areas of Interest
-
-Artificial Intelligence · Machine Learning · Deep Learning · Generative AI · Large Language Models · Natural Language Processing · Retrieval-Augmented Generation · Computer Vision · Data Science & Analytics
+- 🤖 **Generative AI & LLMs** — Large Language Models, prompting, embeddings and inference.
+- 🧠 **Agentic AI** — AI agents, tool calling, reasoning and multi-step workflows.
+- 🔎 **RAG Systems** — Document processing, semantic retrieval, reranking and grounded generation.
+- ⚡ **NLP & Transformers** — Attention mechanisms, sentence transformers and multilingual NLP.
+- 📊 **Machine Learning** — Classification, model evaluation, feature engineering and ensemble learning.
+- 💻 **Software Engineering** — Backend development, REST APIs, databases and full-stack applications.
+- ☁️ **Cloud & DevOps** — Docker, containerization, deployment and cloud technologies.
+- 🧩 **DSA in Java** — Dynamic Programming, Trees, Graphs, BFS, DFS, shortest paths and problem-solving patterns.
 
 ---
 
-### 🛠️ Tools & Technologies
+## 🛠️ Tech Stack & Tools
 
-**Languages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp" />
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,sql" />
 </p>
 
-**Machine Learning & Data Science**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikit-learn/scikit-learn-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40"/>
+### AI / Machine Learning / Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 </p>
 
-**Generative AI & NLP**
+`Machine Learning` · `Deep Learning` · `NLP` · `Transformers` · `LLMs` · `RAG` · `Embeddings` · `Sentence Transformers` · `Vector Search` · `XGBoost` · `Pandas` · `NumPy`
 
-Transformers · Large Language Models (LLMs) · RAG · Embeddings · Vector Search · Attention & Self-Attention · Sentence Transformers · Multilingual NLP
+### Generative AI & AI Engineering
+
+`Large Language Models` · `Retrieval-Augmented Generation` · `Agentic AI` · `Prompt Engineering` · `Semantic Search` · `Vector Databases` · `Tool Calling` · `Human-in-the-Loop Systems`
+
+### Backend & Full-Stack Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,vite,nodejs,html,css" />
+</p>
+
+`REST APIs` · `FastAPI` · `React` · `Node.js` · `Supabase`
+
+### Databases, DevOps & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,postgres,git,github,linux,vscode" />
+</p>
+
+`Qdrant` · `Supabase` · `PostgreSQL` · `Neon` · `Docker` · `Git` · `GitHub` · `GitHub Codespaces`
 
 ---
 
-### 📚 Current Learning Path
+## 📚 My Current Learning Journey
+
+I'm following a foundation-first approach to becoming a stronger AI and software engineer.
 
 ```text
-Machine Learning
-      ↓
-Deep Learning
-      ↓
-Transformers & NLP
-      ↓
-Generative AI & LLMs
-      ↓
-RAG & AI Applications
+Programming Fundamentals
+          |
+          v
+Data Structures & Algorithms
+          |
+          v
+Machine Learning & Deep Learning
+          |
+          v
+NLP, Transformers & Attention
+          |
+          v
+Generative AI & Large Language Models
+          |
+          v
+RAG Systems & Agentic AI
+          |
+          v
+Full-Stack AI Applications
+          |
+          v
+Scalable Systems & Cloud Deployment
 ```
 
-Alongside AI, I'm strengthening my **Data Structures & Algorithms in Java**, focusing on problem-solving patterns and writing efficient solutions.
+Alongside AI engineering, I'm consistently practising **Data Structures and Algorithms in Java**, focusing on understanding patterns, writing solutions from scratch and improving problem-solving skills.
 
 ---
 
-### 🌐 Connect With Me
+## 🎯 What I'm Working Towards
 
-<p align="left">
-  <a href="https://linkedin.com/in/aana-goyal-951386324" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40"/>
+- Developing deeper expertise in Generative AI and Agentic AI.
+- Strengthening software engineering and system design fundamentals.
+- Building practical and scalable AI-powered applications.
+- Improving problem-solving and algorithmic thinking.
+- Exploring open-source contributions and hackathons.
+- Preparing for AI Engineer / GenAI Engineer internship opportunities.
+
+---
+
+## 🌐 Let's Connect
+
+<p>
+  <a href="https://linkedin.com/in/aana-goyal-951386324">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin" />
   </a>
-  &nbsp;
-  <a href="https://instagram.com/goyal_aana_" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" height="40"/>
-  </a>
-  &nbsp;
   <a href="mailto:goyalaana299@gmail.com">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Gmail.svg" width="40" height="40"/>
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 > **Learn deeply. Build practically. Solve intelligently.**
 
-<p align="center">✨ <i>Always learning. Always building. Always improving.</i> ✨</p>
-<p align="center"><b>Code. Learn. Build. Repeat.</b></p>
+<p align="center">
+  <i>Turning curiosity into knowledge, and knowledge into working systems.</i>
+</p>
+
+<p align="center">
+  <b>Code. Learn. Build. Iterate. 🚀</b>
+</p>
