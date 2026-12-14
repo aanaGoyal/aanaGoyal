@@ -1,6 +1,6 @@
 # Hi there, I'm Aana Goyal 👋
 
-### Computer Science Student | AI Engineer in Progress | Generative AI & Agentic AI Enthusiast
+### Computer Science Student | Generative AI & Agentic AI Enthusiast
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00A8E8&center=true&vCenter=true&width=750&lines=Generative+AI+%26+Large+Language+Models;Agentic+AI+%26+RAG+Systems;Machine+Learning+%26+NLP;Building+AI-Powered+Applications;Full-Stack+Development;Learning+DSA+One+Problem+at+a+Time" alt="Typing SVG" />
